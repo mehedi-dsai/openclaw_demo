@@ -7,4 +7,4 @@ This is a demo repository for OpenClaw.
 - Run project
 
 ## Author
-Mehedi Hasan
+Giash vai kemon ache?
